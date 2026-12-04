@@ -112,7 +112,7 @@ export default function Navbar() {
           className="
           hidden
           items-center
-          gap-12
+          gap-15
 
           lg:flex
           "
