@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import tabLogo from "../../assets/images/tabLogo.png";
-import floatingIMG1 from "../../assets/images/floatingIMG1.jpg";
-import floatingIMG2 from "../../assets/images/floatingIMG2.jpg";
-import floatingIMG3 from "../../assets/images/floatingIMG3.jpg";
-import floatingIMG4 from "../../assets/images/floatingIMG4.jpg";
+import tabLogo from "../../assets/images/tabLogo.webp";
+import floatingIMG1 from "../../assets/images/floatingIMG1.webp";
+import floatingIMG2 from "../../assets/images/floatingIMG2.webp";
+import floatingIMG3 from "../../assets/images/floatingIMG3.webp";
+import floatingIMG4 from "../../assets/images/floatingIMG4.webp";
 
 export default function Hero() {
   const floatingCards = [

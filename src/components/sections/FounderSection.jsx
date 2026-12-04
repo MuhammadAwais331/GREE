@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import founderImg from "../../assets/images/founder.jpg";
+import founderImg from "../../assets/images/founder.webp";
 import { Link } from "react-router-dom";
 
 export default function FounderSection() {

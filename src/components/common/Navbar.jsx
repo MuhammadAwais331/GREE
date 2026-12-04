@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { motion, scale } from "framer-motion";
+import navLogo from "../../assets/images/logo.webp"
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -78,7 +79,7 @@ export default function Navbar() {
            
             "
           >
-            <img src="src/assets/images/logo.png" alt="logo" />
+            <img src={navLogo} alt="logo" />
           </div>
 
           <div className="leading-tight">

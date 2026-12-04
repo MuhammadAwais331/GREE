@@ -8,7 +8,7 @@ import {
   Download,
 } from "lucide-react";
 
-import founderImg from "../assets/images/founder.jpg";
+import founderImg from "../assets/images/founder.webp";
 import cvFile from "../assets/documents/Mushtaq-Ahmad-CV.pdf";
 
 export default function About() {
