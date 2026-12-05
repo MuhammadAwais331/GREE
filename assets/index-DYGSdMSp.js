@@ -137,7 +137,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
               mt-4\r
               text-right\r
               leading-7\r
-              text-gray-400\r
+              text-gray-300\r
               `,children:`حلول هندسية متقدمة للطاقة المتجددة ومشاريع الطاقة الشمسية في المملكة والخليج`}),(0,Q.jsxs)(`div`,{className:`\r
               mt-7\r
               flex\r
@@ -180,6 +180,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                 `,children:(0,Q.jsx)(Er,{size:20})})]})]}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`h3`,{className:`\r
               text-xl\r
               font-bold\r
+              underline\r
               `,children:`Quick Links`}),(0,Q.jsx)(`p`,{className:`\r
               mt-1\r
               text-sm\r
@@ -205,7 +206,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                         text-sm\r
                         `,children:[e.name,e.arabic&&(0,Q.jsx)(`span`,{className:`\r
                           ml-1\r
-                          text-gray-500\r
+                          text-gray-300\r
                           `,children:e.arabic})]})]})},e.name))}),(0,Q.jsxs)(`div`,{className:`\r
             mt-6\r
             flex\r
@@ -228,7 +229,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
               text-gray-300\r
               backdrop-blur-md\r
               transition\r
-              hover:bg-green-600\r
+              hover:bg-green-800\r
               hover:text-white\r
               hover:scale-98\r
               `,children:[`Privacy Policy`,(0,Q.jsx)(`span`,{className:`block`,children:`سياسة الخصوصية`})]}),(0,Q.jsxs)(Mn,{to:`/termsAndConditions`,className:`\r
@@ -247,12 +248,13 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
               text-gray-300\r
               backdrop-blur-md\r
               transition\r
-              hover:bg-green-600\r
+              hover:bg-green-800\r
               hover:text-white\r
               hover:scale-98\r
               `,children:[`Terms & Conditions`,(0,Q.jsx)(`span`,{className:`block`,children:`الشروط والأحكام`})]})]})]}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`h3`,{className:`\r
               text-xl\r
               font-bold\r
+              underline\r
               `,children:`Services`}),(0,Q.jsx)(`p`,{className:`\r
               mt-1\r
               text-sm\r
@@ -272,6 +274,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                     `,children:e},e))})]}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`h3`,{className:`\r
               text-xl\r
               font-bold\r
+              underline\r
               `,children:`Contact`}),(0,Q.jsx)(`p`,{className:`\r
               mt-1\r
               text-sm\r
@@ -282,29 +285,24 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
               `,children:[(0,Q.jsxs)(`div`,{className:`\r
                 flex\r
                 gap-3\r
-                `,children:[(0,Q.jsx)(Mr,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`p`,{children:`0582975676`}),(0,Q.jsx)(`p`,{className:`\r
+                `,children:[(0,Q.jsx)(Mr,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{className:`text-gray-300`,children:[(0,Q.jsx)(`p`,{children:`0582975676`}),(0,Q.jsx)(`p`,{className:`\r
                     text-sm\r
-                    text-gray-400\r
                     `,children:`اتصل الآن`})]})]}),(0,Q.jsxs)(`div`,{className:`\r
                 flex\r
                 gap-3\r
-                `,children:[(0,Q.jsx)(Er,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`p`,{className:`break-all`,children:`engr.mushtaq9@gmail.com`}),(0,Q.jsx)(`p`,{className:`\r
-                    text-sm\r
-                    text-gray-400\r
-                    `,children:`البريد الإلكتروني`})]})]}),(0,Q.jsxs)(`div`,{className:`\r
+                `,children:[(0,Q.jsx)(Er,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{className:`text-gray-300`,children:[(0,Q.jsx)(`p`,{className:`break-all`,children:`engr.mushtaq9@gmail.com`}),(0,Q.jsx)(`p`,{className:`\r
+                    text-sm`,children:`البريد الإلكتروني`})]})]}),(0,Q.jsxs)(`div`,{className:`\r
                 flex\r
                 gap-3\r
-                `,children:[(0,Q.jsx)(Or,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{children:[(0,Q.jsx)(`p`,{children:`Hafr Al Batin, KSA`}),(0,Q.jsx)(`p`,{className:`\r
-                    text-sm\r
-                    text-gray-400\r
-                    `,children:`الموقع`})]})]})]})]})]}),(0,Q.jsxs)(`div`,{className:`\r
+                `,children:[(0,Q.jsx)(Or,{className:`text-green-400`}),(0,Q.jsxs)(`div`,{className:`text-gray-300`,children:[(0,Q.jsx)(`p`,{children:`Hafr Al Batin, KSA`}),(0,Q.jsx)(`p`,{className:`\r
+                    text-sm`,children:`الموقع`})]})]})]})]})]}),(0,Q.jsxs)(`div`,{className:`\r
           mt-14\r
           border-t\r
           border-white/20\r
           pt-6\r
           text-center\r
           text-sm\r
-          text-gray-400\r
+          text-gray-300\r
           `,children:[(0,Q.jsxs)(`p`,{children:[`© `,new Date().getFullYear(),` GREE - Gulf Renewable Energy Engineering`]}),(0,Q.jsx)(`p`,{className:`\r
             mt-2\r
             `,children:`All Rights Reserved | جميع الحقوق محفوظة`})]})]})]})}function Xh(){return(0,Q.jsxs)($.a,{href:`https://wa.me/966582975676`,target:`_blank`,rel:`noopener noreferrer`,animate:{scale:[1,1.12,1]},transition:{duration:2,repeat:1/0,ease:`easeInOut`},className:`\r
